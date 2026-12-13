@@ -1,0 +1,1312 @@
+{
+  "@@locale": "en",
+  "appName": "hamza_app",
+  "welcomeBack": "Welcome Back",
+  "signInSubtitle": "Sign in to your manager account",
+  "emailAddress": "Email Address",
+  "password": "Password",
+  "signIn": "Sign In",
+  "secureAndTrusted": "Secure & Trusted",
+  "optionLight": "Light",
+  "optionDark": "Dark",
+  "optionSystem": "System",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "languageTitle": "Language",
+  "languageSubtitle": "Choose the app language. The layout direction follows it.",
+  "languageSystem": "Device language",
+  "errorNetwork": "No internet connection. Check your network and try again.",
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorForbidden": "You don't have permission to do this.",
+  "errorNotFound": "The requested item was not found.",
+  "errorValidation": "Some of the entered data is invalid.",
+  "errorServer": "A server error occurred. Please try again later.",
+  "errorUnknown": "Something went wrong. Please try again.",
+  "forgotPassword": "Forgot Password?",
+  "fieldRequired": "This field is required.",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "errorInvalidCredentials": "Incorrect email or password.",
+  "errorManagerOnly": "This app is for managers only.",
+  "errorAccountDisabled": "Your account is inactive or your company is suspended.",
+  "createAccount": "Create Account",
+  "createAccountSubtitle": "Register your company to get started",
+  "managerName": "Your full name",
+  "companyName": "Company name",
+  "companyNameEn": "Company name in English (optional)",
+  "teamSize": "Team size",
+  "teamSize1to5": "1–5 people",
+  "teamSize6to20": "6–20 people",
+  "teamSize21to50": "21–50 people",
+  "teamSize51to100": "51–100 people",
+  "teamSize101plus": "More than 100 people",
+  "verifyVia": "Verify using",
+  "channelEmail": "Email",
+  "channelWhatsapp": "WhatsApp",
+  "phoneNumber": "Phone number with country code",
+  "confirmPassword": "Confirm password",
+  "passwordsMismatch": "Passwords do not match.",
+  "invalidEmail": "Enter a valid email address.",
+  "invalidPhone": "Enter a valid phone number, e.g. +9639XXXXXXXX.",
+  "fieldInvalid": "Please check this field.",
+  "alreadyHaveAccount": "Already have an account?",
+  "noAccountYet": "Don't have an account?",
+  "verifyTitle": "Verify your account",
+  "verifySubtitleEmail": "We sent a 6-digit code to {email}.",
+  "@verifySubtitleEmail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifySubtitleWhatsapp": "We sent a code to {phone} on WhatsApp.",
+  "@verifySubtitleWhatsapp": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "verificationCode": "Verification code",
+  "verify": "Verify",
+  "resendCode": "Resend code",
+  "resendIn": "Resend code in {seconds}s",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "codeResent": "A new code has been sent.",
+  "editDetails": "Edit details",
+  "errorInvalidCode": "The code is incorrect or has expired.",
+  "navHome": "Home",
+  "navProjects": "Projects",
+  "navTasks": "Tasks",
+  "navMore": "More",
+  "quickAddTitle": "Quick add",
+  "quickAddTask": "New task",
+  "quickAddProject": "New project",
+  "comingSoon": "Coming soon",
+  "comingSoonSubtitle": "We're working on this feature. It will be available soon.",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "notifications": "Notifications",
+  "featureUnavailable": "This section is not available for your company.",
+  "homeGreeting": "Hello, {name} 👋",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingSubtitle": "Let's get more done today",
+  "statEmployees": "Employees",
+  "statOverdue": "Overdue",
+  "statCompleted": "Completed",
+  "statProjects": "Projects",
+  "completionTitle": "Task completion",
+  "completionOfTotal": "{completed} of {total} tasks completed",
+  "@completionOfTotal": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "completionNoTasks": "No tasks yet",
+  "overdueCount": "{count} overdue",
+  "@overdueCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "unassignedCount": "{count} unassigned",
+  "@unassignedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "upcomingTasks": "Upcoming tasks",
+  "viewAll": "View all",
+  "noUpcomingTasks": "No upcoming tasks.",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "priorityLow": "Low",
+  "priorityMedium": "Medium",
+  "priorityHigh": "High",
+  "priorityUrgent": "Urgent",
+  "tasksSectionTitle": "Tasks",
+  "projectsSectionTitle": "Projects",
+  "ticketRequestsTitle": "Employee requests",
+  "byStatus": "By status",
+  "allTasksOnTime": "All tasks are on schedule",
+  "overdueTasksBanner": "{count} overdue tasks",
+  "@overdueTasksBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusNotStarted": "Not started",
+  "statusInProgress": "In progress",
+  "statusBlocked": "On hold",
+  "statusCompleted": "Completed",
+  "ticketPending": "Pending",
+  "ticketApproved": "Approved",
+  "ticketRejected": "Rejected",
+  "ticketInProgress": "In progress",
+  "ticketCompleted": "Completed",
+  "workReportsTitle": "Work reports",
+  "reportsToday": "Today",
+  "reportsThisWeek": "This week",
+  "reportsThisMonth": "This month",
+  "lastUpdated": "Last updated: {time}",
+  "@lastUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionAppearance": "Appearance",
+  "sectionSections": "Sections",
+  "signOut": "Sign out",
+  "signOutConfirmTitle": "Sign out?",
+  "signOutConfirmBody": "You will need to sign in again to use the app.",
+  "moreTeam": "Team",
+  "moreTicketRequests": "Employee requests",
+  "moreAnnouncements": "Announcements",
+  "moreSharedFiles": "Shared files",
+  "moreWorkReports": "Reports",
+  "morePlatforms": "Accounts & platforms",
+  "moreAuditLogs": "Audit log",
+  "membersTitle": "Members",
+  "membersSubtitle": "Manage your team and send join invitations",
+  "addMember": "Add member",
+  "addPosition": "Add job title",
+  "tabMembers": "Members",
+  "tabPositions": "Job titles",
+  "tabInvitations": "Invitations",
+  "searchMembersHint": "Search by name or email...",
+  "filterTitle": "Filter members",
+  "filterRole": "Role",
+  "filterStatus": "Status",
+  "filterAll": "All",
+  "roleManager": "Manager",
+  "roleEmployee": "Employee",
+  "statusActive": "Active",
+  "statusInactive": "Inactive",
+  "applyFilters": "Apply",
+  "resetFilters": "Reset",
+  "noPosition": "No job title",
+  "membersEmpty": "No members yet.",
+  "membersNoResults": "No matching results.",
+  "youBadge": "You",
+  "actionChangePosition": "Change job title",
+  "actionActivate": "Activate account",
+  "actionDeactivate": "Deactivate account",
+  "actionDelete": "Delete member",
+  "choosePosition": "Choose job title",
+  "removePosition": "Remove job title",
+  "deleteMemberTitle": "Delete member?",
+  "deleteMemberBody": "{name} will be removed from the company.",
+  "@deleteMemberBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deactivateMemberTitle": "Deactivate account?",
+  "deactivateMemberBody": "{name} won't be able to sign in until you reactivate the account.",
+  "@deactivateMemberBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Delete",
+  "deactivate": "Deactivate",
+  "save": "Save",
+  "changesSaved": "Saved.",
+  "memberDeleted": "Member deleted.",
+  "positionsEmpty": "No job titles yet.",
+  "positionNameLabel": "Job title name",
+  "positionActiveLabel": "Active",
+  "newPositionTitle": "New job title",
+  "editPositionTitle": "Edit job title",
+  "positionCreated": "Job title added.",
+  "invitationsEmpty": "No invitations.",
+  "inviteMemberTitle": "Invite a new member",
+  "inviteMemberHint": "We'll email an invitation so the member can create an account and join your team.",
+  "positionFieldLabel": "Job title",
+  "sendInvitation": "Send invitation",
+  "invitationSent": "Invitation sent.",
+  "noActivePositions": "Add an active job title first so you can send invitations.",
+  "invitationPending": "Pending",
+  "invitationAccepted": "Accepted",
+  "invitationExpired": "Expired",
+  "invitationRevoked": "Revoked",
+  "revokeInvitationTitle": "Revoke invitation?",
+  "revokeInvitationBody": "{email} won't be able to join with this invitation.",
+  "@revokeInvitationBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "revokeInvitation": "Revoke invitation",
+  "invitationRevokedDone": "Invitation revoked.",
+  "timeAgoNow": "Just now",
+  "timeAgoHours": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@timeAgoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeAgoDays": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@timeAgoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectsTitle": "Projects",
+  "projectsSubtitle": "Browse all your company's projects and keep an eye on deadlines.",
+  "searchProjectsHint": "Search projects...",
+  "newProject": "New project",
+  "projectsTotal": "Total projects",
+  "projectsEmpty": "No projects yet.",
+  "projectsNoResults": "No projects match your search or filters.",
+  "filterProjectsTitle": "Filter projects",
+  "filterPriority": "Priority",
+  "filterDateRange": "Date range",
+  "filterFrom": "From",
+  "filterTo": "To",
+  "selectDate": "Select date",
+  "daysLeft": "{count, plural, =0{Due today} =1{1 day left} other{{count} days left}}",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysOverdue": "{count, plural, =1{1 day overdue} other{{count} days overdue}}",
+  "@daysOverdue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectDetailsTitle": "Project details",
+  "projectDurationTitle": "Timeline",
+  "projectStart": "Start",
+  "projectEnd": "End",
+  "projectDescriptionTitle": "Description",
+  "projectTeamTitle": "Team",
+  "projectCreatedBy": "Created by",
+  "projectDevelopers": "Assigned developers",
+  "projectNoTeam": "No developers assigned yet.",
+  "projectAttachmentsTitle": "Attachments",
+  "projectNoAttachments": "No attachments.",
+  "copyLink": "Copy link",
+  "linkCopied": "Link copied",
+  "projectTasksTitle": "Project tasks",
+  "projectNoTasks": "No tasks in this project yet.",
+  "projectTabDetails": "Details",
+  "projectTabTasks": "Tasks",
+  "projectTabComments": "Comments",
+  "projectTabMedia": "Media",
+  "projectTimeCaption": "Time",
+  "projectPriorityLabel": "Priority",
+  "projectStatusLabel": "Status",
+  "projectCompletionTitle": "Completion",
+  "projectViewDetails": "View details",
+  "projectTasksInProgress": "{count} in progress",
+  "@projectTasksInProgress": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectTasksRemaining": "{count} remaining",
+  "@projectTasksRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectManageTasks": "Manage tasks",
+  "edit": "Edit",
+  "projectMediaTitle": "Photos & videos",
+  "projectFilesTitle": "Files",
+  "fileOpenFailed": "Couldn't open the file. Check your connection and try again.",
+  "fileNoApp": "No app on this device can open this file.",
+  "commentsEmpty": "No comments yet",
+  "commentsEmptyHint": "No comments yet. Start the conversation with your team.",
+  "commentHint": "Write a comment…",
+  "commentReplyHint": "Write a reply…",
+  "commentReplyingTo": "Replying to {name}",
+  "@commentReplyingTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "commentEditing": "Editing comment",
+  "commentReply": "Reply",
+  "commentLike": "Like",
+  "commentEdited": "edited",
+  "commentNew": "New",
+  "commentDeleteTitle": "Delete comment",
+  "commentDeleteBody": "This comment will be deleted permanently.",
+  "commentViewReplies": "View replies ({count})",
+  "@commentViewReplies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commentLoadMore": "Load more comments",
+  "commentAttach": "Attach files",
+  "commentSend": "Send",
+  "commentMaxFiles": "You can attach up to {count} files.",
+  "@commentMaxFiles": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commentFileTooLarge": "{name} is larger than 10 MB.",
+  "@commentFileTooLarge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "projectFormEditTitle": "Edit project",
+  "projectFormPreview": "Live preview",
+  "projectFormPreviewName": "Project name",
+  "projectFormBasics": "Basics",
+  "projectNameLabel": "Project name",
+  "projectNameHint": "e.g. Customer mobile app",
+  "projectNameRequired": "Enter a project name.",
+  "projectNameTooLong": "The name can't exceed 255 characters.",
+  "projectDescriptionHint": "What is this project about? (optional)",
+  "projectFormSchedule": "Schedule",
+  "projectDurationDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@projectDurationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectPresetWeek": "1 week",
+  "projectPresetTwoWeeks": "2 weeks",
+  "projectPresetMonth": "1 month",
+  "projectPresetThreeMonths": "3 months",
+  "projectPresetsLabel": "Quick duration",
+  "projectFormStatusPriority": "Status & priority",
+  "projectFormTeam": "Team",
+  "projectFormAddMember": "Add member",
+  "projectFormPickMembers": "Choose team members",
+  "projectFormSearchMembers": "Search members",
+  "projectFormNoMembers": "No members found.",
+  "projectFormMembersSelected": "{count} selected",
+  "@projectFormMembersSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectFormDone": "Done",
+  "projectFormNoTeamSelected": "No one assigned yet.",
+  "projectFormAttachments": "Attachments",
+  "projectFormAddFiles": "Add files",
+  "projectFormFilesHint": "Up to {max} files, 10 MB each",
+  "@projectFormFilesHint": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "projectFormNewFile": "New",
+  "projectFormMaxFiles": "You can attach up to {max} files.",
+  "@projectFormMaxFiles": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "projectFormCreate": "Create project",
+  "projectFormSave": "Save changes",
+  "projectCreated": "Project created.",
+  "projectUpdated": "Project updated.",
+  "projectDeleted": "Project deleted.",
+  "projectDeleteTitle": "Delete project?",
+  "projectDeleteBody": "\"{name}\" and its data will be deleted. This can't be undone.",
+  "@projectDeleteBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "projectDiscardTitle": "Discard changes?",
+  "projectDiscardBody": "Your unsaved changes will be lost.",
+  "projectDiscardConfirm": "Discard",
+  "tasksTitle": "Tasks",
+  "tasksSubtitle": "Standalone tasks that are not part of a project.",
+  "searchTasksHint": "Search tasks...",
+  "newTask": "New task",
+  "tasksTotal": "Total tasks",
+  "tasksEmpty": "No standalone tasks yet.",
+  "tasksNoResults": "No tasks match your search or filters.",
+  "filterTasksTitle": "Filter tasks",
+  "taskAssigneesDone": "{done} of {total} done",
+  "@taskAssigneesDone": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "taskFormEditTitle": "Edit task",
+  "taskTitleLabel": "Task title",
+  "taskTitleHint": "e.g. Review the monthly report",
+  "taskTitleRequired": "Enter the task title.",
+  "taskTitleTooLong": "The title must be 255 characters or fewer.",
+  "taskDescriptionHint": "What needs to be done? (optional)",
+  "taskFormPreviewName": "Task title",
+  "taskFormCreate": "Create task",
+  "taskCreated": "Task created.",
+  "taskUpdated": "Task updated.",
+  "taskTeamRequired": "Assign at least one team member.",
+  "taskFormInProject": "In project: {name}",
+  "@taskFormInProject": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskDetailsTitle": "Task details",
+  "taskProgressCaption": "Done",
+  "taskAssigneesTitle": "Team",
+  "taskNoAssignees": "No one is assigned to this task.",
+  "taskAssigneeDoneOn": "Finished on {date}",
+  "@taskAssigneeDoneOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taskDeleteTitle": "Delete task?",
+  "taskDeleteBody": "“{title}” and its comments and attachments will be permanently deleted.",
+  "@taskDeleteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "taskDeleted": "Task deleted.",
+  "timeAgoMinutes": "{count, plural, =1{1 minute ago} other{{count} minutes ago}}",
+  "notifTabUnread": "Unread",
+  "notifTabRead": "Read",
+  "notifMarkAllRead": "Mark all as read",
+  "notifAllMarkedRead": "All notifications marked as read",
+  "notifEmptyAll": "No notifications yet",
+  "notifEmptyUnread": "You're all caught up",
+  "notifEmptyRead": "No read notifications yet",
+  "notifTitleTaskCompleted": "Task Completed",
+  "notifTitleTaskAssigned": "Task Assigned",
+  "notifTitleTaskCreated": "New Task",
+  "notifTitleTaskUpdated": "Task Updated",
+  "notifTitleTaskDeleted": "Task Deleted",
+  "notifTitleProjectCreated": "New Project",
+  "notifTitleProjectUpdated": "Project Updated",
+  "notifTitleProjectDeleted": "Project Deleted",
+  "notifTitleComment": "New Comment",
+  "notifTitleMember": "Team Update",
+  "notifTitleTicket": "Employee Request",
+  "notifTitleAnnouncement": "Announcement",
+  "notifTitleWorkReport": "Work Report",
+  "notifTitleGeneric": "Notification",
+  "@timeAgoMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "permRolesView": "View roles & permissions",
+  "permRolesManage": "Manage sub-roles",
+  "permRolesAssign": "Assign roles & permissions to subordinates",
+  "permProjectsViewAll": "View all projects",
+  "permProjectsViewSubordinates": "View subordinates' projects",
+  "permProjectsCreate": "Create projects",
+  "permProjectsUpdate": "Edit projects",
+  "permProjectsDelete": "Delete projects",
+  "permTasksViewAll": "View all tasks",
+  "permTasksViewSubordinates": "View subordinates' tasks",
+  "permTasksCreate": "Create tasks",
+  "permTasksUpdate": "Edit tasks",
+  "permTasksDelete": "Delete tasks",
+  "permTasksChangeStatus": "Change task status",
+  "permWorkReportsViewAll": "View all work reports",
+  "permWorkReportsViewSubordinates": "View subordinates' work reports",
+  "permTicketRequestsManage": "Manage employee requests",
+  "permTicketRequestsViewSubordinates": "View subordinates' requests",
+  "permAnnouncementsManage": "Publish and manage announcements",
+  "permSharedDocumentsManage": "Manage shared documents",
+  "permArchiveView": "View the electronic archive",
+  "permArchiveDownload": "Download archive documents",
+  "permArchiveCreate": "Add archive documents",
+  "permArchiveUpdate": "Edit archive documents",
+  "permArchiveDelete": "Delete archive documents",
+  "permArchiveCategoriesManage": "Manage archive categories",
+  "permArchiveRemindersReceive": "Receive archive reminders",
+  "permPlatformsManage": "Manage platforms and their accounts",
+  "permUsersView": "View company members",
+  "permUsersManage": "Manage subordinates (activate, job title, delete)",
+  "permUsersInvite": "Invite new members",
+  "permPositionsManage": "Manage job titles",
+  "permDashboardView": "View the statistics dashboard",
+  "permAuditLogsView": "View the audit log",
+  "permCommentsModerate": "Moderate others' comments",
+  "permGroupGeneral": "General",
+  "permGroupProjects": "Projects",
+  "permGroupTasks": "Tasks",
+  "permGroupWorkReports": "Work reports",
+  "permGroupTicketRequests": "Requests",
+  "permGroupAnnouncements": "Announcements",
+  "permGroupSharedDocuments": "Shared documents",
+  "permGroupArchive": "Electronic archive",
+  "permGroupPlatforms": "Platforms",
+  "permGroupDashboard": "Dashboard",
+  "permGroupAuditLogs": "Audit log",
+  "moreRoles": "Roles & permissions",
+  "rolesTitle": "Roles & permissions",
+  "rolesSubtitle": "Build your team hierarchy and set what each role can do.",
+  "searchRolesHint": "Search roles…",
+  "rolesCompany": "Company",
+  "rolesCompanyTopLevel": "Top level in the system",
+  "rolesEmpty": "No roles yet. Create the first one.",
+  "rolesNoResults": "No roles match your search.",
+  "newRole": "New role",
+  "roleNoDescription": "No description",
+  "rolePermissionsCount": "{count, plural, =1{1 permission} other{{count} permissions}}",
+  "@rolePermissionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleMembersCount": "{count, plural, =1{1 member} other{{count} members}}",
+  "@roleMembersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleChildrenCount": "{count, plural, =1{1 sub-role} other{{count} sub-roles}}",
+  "@roleChildrenCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleDetailsTitle": "Role details",
+  "roleGrantedPermissions": "Granted permissions",
+  "roleAssignedMembers": "Assigned members",
+  "roleChildRoles": "Direct sub-roles",
+  "roleNoMembers": "No members are assigned to this role.",
+  "roleNoChildren": "No sub-roles under this role.",
+  "roleNoPermissions": "This role has no permissions yet.",
+  "roleShowPermissions": "Show details",
+  "roleHidePermissions": "Hide details",
+  "roleEdit": "Edit role",
+  "roleAssignMembers": "Assign members",
+  "roleAddChild": "Add sub-role",
+  "roleDelete": "Delete role",
+  "roleDeleteTitle": "Delete this role?",
+  "roleDeleteBody": "The role “{name}” will be deleted permanently.",
+  "@roleDeleteBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roleDeleted": "Role deleted",
+  "roleDeleteBlocked": "This role can't be deleted while it has sub-roles or active members.",
+  "roleFormNewTitle": "Create a new role",
+  "roleFormEditTitle": "Edit role",
+  "roleStepInfo": "Role details",
+  "roleStepPlace": "Position in tree",
+  "roleStepPermissions": "Permissions",
+  "roleStepReview": "Review & save",
+  "roleNameLabel": "Role name",
+  "roleNameHint": "Enter the role name",
+  "roleNameRequired": "Enter the role name",
+  "roleNameTooLong": "The name can't exceed 100 characters",
+  "roleDescriptionLabel": "Description (optional)",
+  "roleDescriptionHint": "A short description of this role's responsibilities…",
+  "rolePickParent": "Choose the parent role",
+  "roleParentHint": "The role you pick will sit directly above this one.",
+  "roleResultingPath": "Resulting path",
+  "roleParentLabel": "Parent",
+  "roleLevel": "Level {level}",
+  "@roleLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "rolePermissionsSearchHint": "Search permissions…",
+  "rolePermissionsSelected": "{selected} / {total}",
+  "@rolePermissionsSelected": {
+    "placeholders": {
+      "selected": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "roleSelectAll": "Select all",
+  "roleClearAll": "Clear",
+  "roleAllFeatures": "All features",
+  "roleRequires": "Requires: {names}",
+  "@roleRequires": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "roleDependenciesAdded": "{count, plural, =1{1 required permission was added} other{{count} required permissions were added}}",
+  "@roleDependenciesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleDependentsRemoved": "{count, plural, =1{1 dependent permission was removed} other{{count} dependent permissions were removed}}",
+  "@roleDependentsRemoved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rolePermissionsNone": "No permissions selected",
+  "roleReviewGroups": "Included permissions",
+  "roleFormCreate": "Create role",
+  "roleFormSave": "Save changes",
+  "roleCreated": "Role created",
+  "roleUpdated": "Role updated",
+  "roleStepDone": "Done",
+  "roleAssignTitle": "Assign members — {name}",
+  "@roleAssignTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roleAssignSubtitle": "Add or remove the members linked directly to this role. A member can hold more than one role.",
+  "roleAssignTabAll": "All ({count})",
+  "@roleAssignTabAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleAssignTabAssigned": "Assigned ({count})",
+  "@roleAssignTabAssigned": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roleAssignSearchHint": "Search by member name or email…",
+  "roleAssignAction": "Assign",
+  "roleUnassignAction": "Remove",
+  "roleAssignNoMembers": "No employees to show.",
+  "roleAssignSavedInstantly": "Changes are saved instantly",
+  "roleClose": "Close",
+  "actionAssignRoles": "Manage roles",
+  "memberRolesTitle": "Member roles",
+  "memberRolesHint": "Pick the roles this member holds.",
+  "announcementsTitle": "Announcements",
+  "announcementsSubtitle": "Publish announcements to all employees or selected ones.",
+  "searchAnnouncementsHint": "Search announcements…",
+  "newAnnouncement": "New announcement",
+  "announcementsEmpty": "No announcements yet. Publish the first one.",
+  "announcementsNoResults": "No announcements match your search.",
+  "announcementAudienceAll": "All employees",
+  "announcementAudienceSelected": "Selected employees",
+  "announcementAudienceAllHint": "All active company employees",
+  "announcementAudienceSelectedHint": "Pick specific members by name",
+  "announcementRecipientsCount": "{count, plural, =1{1 employee} other{{count} employees}}",
+  "@announcementRecipientsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "announcementViewDetails": "View details",
+  "announcementDetailsTitle": "Announcement details",
+  "announcementReadProgress": "{read} of {total} read",
+  "@announcementReadProgress": {
+    "placeholders": {
+      "read": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "announcementRecipientsTitle": "Recipients",
+  "announcementTabAll": "All",
+  "announcementTabRead": "Read",
+  "announcementTabUnread": "Not read",
+  "announcementNotRead": "Not read yet",
+  "announcementRecipientsFailed": "Couldn't load the recipients.",
+  "announcementNoRecipients": "No recipients to show.",
+  "announcementEdit": "Edit announcement",
+  "announcementDelete": "Delete announcement",
+  "announcementDeleteTitle": "Delete this announcement?",
+  "announcementDeleteBody": "The announcement “{title}” will be deleted permanently.",
+  "@announcementDeleteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "announcementDeleted": "Announcement deleted",
+  "announcementFormNewTitle": "New announcement",
+  "announcementFormEditTitle": "Edit announcement",
+  "announcementPreviewTitle": "Preview",
+  "announcementPreviewFallback": "Announcement title",
+  "announcementStepContent": "Content",
+  "announcementStepAudience": "Recipients",
+  "announcementTitleLabel": "Title",
+  "announcementTitleHint": "A short, clear title",
+  "announcementTitleRequired": "Enter the title",
+  "announcementTitleTooLong": "The title can't exceed 150 characters",
+  "announcementBodyLabel": "Announcement text",
+  "announcementBodyHint": "Write the announcement here…",
+  "announcementBodyRequired": "Enter the announcement text",
+  "announcementNotifyHint": "Recipients are notified instantly when you publish, and you can track who read it from the announcement page.",
+  "announcementAudienceLocked": "Recipients can't be changed after publishing. You can edit the title and text only.",
+  "announcementNeedRecipients": "Choose at least one employee.",
+  "announcementPublish": "Publish announcement",
+  "announcementSave": "Save changes",
+  "announcementPublished": "Announcement published",
+  "announcementUpdated": "Announcement updated",
+  "ticketRequestsSubtitle": "Review employee requests and decide to approve or reject them.",
+  "searchTicketsHint": "Search requests…",
+  "ticketTabPending": "Pending",
+  "ticketTabAccepted": "Accepted",
+  "ticketTabRejected": "Rejected",
+  "ticketStatusPending": "Pending",
+  "ticketStatusApproved": "Approved",
+  "ticketStatusRejected": "Rejected",
+  "ticketStatusInProgress": "In progress",
+  "ticketStatusCompleted": "Completed",
+  "ticketStatusUnknown": "Unknown",
+  "ticketFilterTitle": "Filter requests",
+  "ticketFilterScope": "Show",
+  "ticketScopeAll": "All requests",
+  "ticketScopeCreated": "Created by me",
+  "ticketScopeAssigned": "Assigned to me",
+  "ticketFilterEmployee": "Employee",
+  "ticketFilterAllEmployees": "All employees",
+  "ticketSearchEmployeesHint": "Search employees…",
+  "ticketsEmpty": "No requests yet.",
+  "ticketsEmptyPending": "No pending requests.",
+  "ticketsEmptyAccepted": "No accepted requests.",
+  "ticketsEmptyRejected": "No rejected requests.",
+  "ticketsNoResults": "No requests match your search.",
+  "ticketAssignedTo": "Assigned to:",
+  "ticketNotAssigned": "Not assigned yet",
+  "ticketViewDetails": "View details",
+  "ticketApprove": "Approve",
+  "ticketReject": "Reject",
+  "ticketApproveTitle": "Approve this request?",
+  "ticketRejectTitle": "Reject request",
+  "ticketRejectHint": "Reason for rejection (required)",
+  "ticketApprovedDone": "Request approved.",
+  "ticketRejectedDone": "Request rejected.",
+  "ticketAssignedDone": "Assignment saved.",
+  "ticketAssign": "Assign",
+  "ticketDetailsTitle": "Request details",
+  "ticketDescriptionTitle": "Request description",
+  "ticketNoDescription": "No description.",
+  "ticketRequester": "Requested by",
+  "ticketUnknownRequester": "Requester unavailable.",
+  "ticketSubmittedOn": "Submitted",
+  "ticketReviewedBy": "Reviewed by",
+  "ticketReviewedOn": "Reviewed on",
+  "ticketRejectionReason": "Rejection reason",
+  "ticketAssigneesTitle": "Assigned employees",
+  "ticketNoAssignees": "No employee has been assigned yet.",
+  "ticketAssignmentNote": "Assignment note",
+  "ticketCompletionNote": "Completion note",
+  "ticketManageAssignees": "Assign employees",
+  "ticketEditAssignees": "Change assignees",
+  "ticketAssignTitle": "Assign request",
+  "ticketAssignHint": "Choose the employees who will handle this request.",
+  "ticketAssignNoteHint": "Note (optional)",
+  "ticketAssignConfirm": "Assign",
+  "ticketNoEmployees": "No active employees to show.",
+  "ticketApproveBody": "“{title}” will be marked as approved.",
+  "@ticketApproveBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketAssignSelected": "{count, plural, =0{No one selected} =1{1 selected} other{{count} selected}}",
+  "@ticketAssignSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sharedDocsTitle": "Shared files",
+  "sharedDocsSubtitle": "Documents you've shared with your employees",
+  "newSharedDocument": "New document",
+  "searchSharedDocsHint": "Search by title or file name",
+  "sharedDocsEmpty": "No shared files yet.",
+  "sharedDocsNoResults": "No documents match your search.",
+  "sharedDocsFilterTitle": "Filter documents",
+  "sharedDocsFilterDates": "Publish date",
+  "sharedCategoryPdf": "PDF",
+  "sharedCategoryImage": "Images",
+  "sharedCategoryDocument": "Documents",
+  "sharedCategorySpreadsheet": "Spreadsheets",
+  "sharedCategoryOther": "Other",
+  "sharedDocDetailsTitle": "Document details",
+  "sharedDocOpenFile": "Open file",
+  "sharedDocFileInfo": "File information",
+  "sharedDocFileName": "File name",
+  "sharedDocFileSize": "Size",
+  "sharedDocPublishedAt": "Published",
+  "sharedDocUpdatedAt": "Last updated",
+  "sharedDocDescriptionTitle": "Description and notes",
+  "sharedDocEdit": "Edit document",
+  "sharedDocDelete": "Delete document",
+  "sharedDocDeleteTitle": "Delete this document?",
+  "sharedDocDeleteBody": "The document “{title}” will be deleted permanently and employees will lose access to it.",
+  "@sharedDocDeleteBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedDocDeleted": "Document deleted",
+  "sharedDocFormNewTitle": "New shared document",
+  "sharedDocFormEditTitle": "Edit document",
+  "sharedDocStepTitle": "Document title",
+  "sharedDocStepFile": "File and document details",
+  "sharedDocStepDescription": "Description and notes (optional)",
+  "sharedDocTitleLabel": "Document title",
+  "sharedDocTitleHint": "Enter the document title…",
+  "sharedDocTitleRequired": "Please enter the document title",
+  "sharedDocPickFile": "Tap to choose a file from your device",
+  "sharedDocFileHint": "PDF, Word, Excel, images or archives (up to 10 MB)",
+  "sharedDocFileRequired": "Please choose the file to upload",
+  "sharedDocFileLocked": "The file can't be replaced after publishing. To change it, delete the document and upload a new one.",
+  "sharedDocDescriptionHint": "Add a description of the document or instructions for recipients…",
+  "sharedDocPreviewFallback": "Document title",
+  "sharedDocPublish": "Publish document",
+  "sharedDocSave": "Save changes",
+  "sharedDocPublished": "Document published",
+  "sharedDocUpdated": "Document updated",
+  "reportsSubtitle": "Review the work reports your employees submit.",
+  "searchReportsHint": "Search reports…",
+  "reportsEmpty": "No work reports yet.",
+  "reportsNoResults": "No reports match your search.",
+  "reportsTotal": "{count, plural, =1{1 report} other{{count} reports}}",
+  "@reportsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportGeneral": "General report",
+  "reportGeneralHint": "This report is not linked to any project or task.",
+  "reportDetailsTitle": "Report details",
+  "reportCreatedBy": "Created by",
+  "reportCreatedAt": "Created",
+  "reportProjectsTitle": "Projects",
+  "reportTasksTitle": "Tasks",
+  "reportNoNote": "No notes were written for this item.",
+  "reportProjectsCount": "{count, plural, =1{1 project} other{{count} projects}}",
+  "@reportProjectsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportTasksCount": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "@reportTasksCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "auditLogsTitle": "Audit log",
+  "auditLogsEmpty": "No audit log entries.",
+  "auditLogChanges": "Changes",
+  "auditLogNoChanges": "No changes recorded.",
+  "auditLogAction": "Action",
+  "auditLogSubject": "Subject type",
+  "auditLogAll": "All",
+  "auditLogDateFrom": "From date",
+  "auditLogDateTo": "To date",
+  "auditSubjectProject": "Project",
+  "auditSubjectTask": "Task",
+  "auditSubjectWorkReport": "Work report",
+  "auditSubjectTicketRequest": "Ticket request",
+  "auditSubjectAnnouncement": "Announcement",
+  "auditSubjectSharedDocument": "Shared document",
+  "accountLockedFor": "Try again in {remaining}.",
+  "@accountLockedFor": {
+    "placeholders": {
+      "remaining": {
+        "type": "String"
+      }
+    }
+  },
+  "backToSignIn": "Back to sign in",
+  "biometricConfirmToEnable": "Confirm your identity to enable biometric login.",
+  "biometricEnableFailed": "Biometric login could not be enabled.",
+  "biometricFailed": "Biometric authentication failed.",
+  "biometricLockedOut": "Biometric login is temporarily locked.",
+  "biometricLogin": "Sign in with biometrics",
+  "biometricMoreSubtitle": "Use your fingerprint or face to sign in faster.",
+  "biometricPromptReason": "Verify your identity to sign in.",
+  "biometricTitle": "Biometric login",
+  "biometricUnavailable": "Biometric authentication is unavailable on this device.",
+  "biometricUnlockTitle": "Unlock with biometrics",
+  "changeRecoveryMethod": "Choose another recovery method",
+  "continueAction": "Continue",
+  "errorRateLimited": "Too many attempts. Please try again later.",
+  "forgotPasswordSubtitle": "Recover access to your account.",
+  "forgotPasswordTitle": "Forgot password",
+  "loginIdentifier": "Email or phone number",
+  "newPassword": "New password",
+  "orUsePassword": "Or use your password",
+  "passwordResetSuccess": "Password reset successful",
+  "passwordResetSuccessBody": "You can now sign in with your new password.",
+  "recoveryCodeSentTo": "A verification code was sent to {destination}.",
+  "@recoveryCodeSentTo": {
+    "placeholders": {
+      "destination": {
+        "type": "String"
+      }
+    }
+  },
+  "recoveryNoOptions": "No recovery methods are available for this account.",
+  "recoveryOptionEmail": "Email",
+  "recoveryOptionOther": "Text message",
+  "recoveryOptionWhatsapp": "WhatsApp",
+  "recoveryOptionsSubtitle": "Choose how to recover access to {identifier}.",
+  "@recoveryOptionsSubtitle": {
+    "placeholders": {
+      "identifier": {
+        "type": "String"
+      }
+    }
+  },
+  "recoveryOptionsTitle": "Recover your account",
+  "resetPasswordAction": "Reset password",
+  "sendRecoveryCode": "Send verification code",
+  "tooManyRequestsFor": "Try again in {remaining}.",
+  "@tooManyRequestsFor": {
+    "placeholders": {
+      "remaining": {
+        "type": "String"
+      }
+    }
+  },
+  "auditLogsSubtitle": "Who changed what, and when",
+  "auditLogFilterTitle": "Filter the log",
+  "auditLogDateRange": "Date range",
+  "auditLogDetailsTitle": "Entry details",
+  "auditLogSubjectName": "Record",
+  "auditLogRecordId": "Record ID",
+  "auditLogWhen": "Date and time",
+  "auditLogBefore": "Before",
+  "auditLogAfter": "After",
+  "auditSystemActor": "System",
+  "auditValueYes": "Yes",
+  "auditValueNo": "No",
+  "auditChangesCount": "{count, plural, =1{1 change} other{{count} changes}}",
+  "@auditChangesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "auditSubjectArchiveDocument": "Archive document",
+  "auditSubjectArchiveCategory": "Archive category",
+  "auditSubjectPlatformAccount": "Platform account",
+  "auditSubjectTenant": "Company",
+  "auditSubjectUser": "Member",
+  "auditSubjectRole": "Role",
+  "auditVerbCreated": "Created",
+  "auditVerbUpdated": "Updated",
+  "auditVerbDeleted": "Deleted",
+  "auditVerbRestored": "Restored",
+  "auditVerbApproved": "Approved",
+  "auditVerbRejected": "Rejected",
+  "auditVerbAssigned": "Assigned",
+  "auditVerbStatusChanged": "Status changed",
+  "auditVerbOverallStatusChanged": "Overall status changed",
+  "auditVerbEmployeeAssignmentStatusChanged": "Employee status changed",
+  "auditVerbAssignedEmployeesChanged": "Assignees changed",
+  "auditVerbContextsChanged": "Report items changed",
+  "auditVerbAttachmentsAdded": "Attachments added",
+  "auditVerbAttachmentDeleted": "Attachment deleted",
+  "auditVerbFileReplaced": "File replaced",
+  "auditVerbBrandingUpdated": "Branding updated",
+  "auditVerbLogoUpdated": "Logo updated",
+  "auditVerbRoleChanged": "Roles changed",
+  "auditVerbPermissionsChanged": "Permissions changed",
+  "auditVerbContactVerificationRequested": "Contact verification requested",
+  "auditVerbContactVerified": "Contact verified",
+  "auditVerbContactVerificationCancelled": "Contact verification cancelled",
+  "auditVerbContactChanged": "Contact changed",
+  "auditVerbContactRemoved": "Contact removed",
+  "auditFieldName": "Name",
+  "auditFieldTitle": "Title",
+  "auditFieldDescription": "Description",
+  "auditFieldBody": "Text",
+  "auditFieldStatus": "Status",
+  "auditFieldPriority": "Priority",
+  "auditFieldStartDate": "Start date",
+  "auditFieldEndDate": "End date",
+  "auditFieldAssignees": "Assignees",
+  "auditFieldIsActive": "Active",
+  "auditFieldEmail": "Email",
+  "auditFieldPhone": "Phone",
+  "auditFieldPosition": "Position",
+  "auditFieldAudience": "Audience",
+  "auditFieldRoles": "Roles",
+  "auditFieldPermissions": "Permissions",
+  "auditFieldParentRole": "Parent role",
+  "auditFieldFileName": "File name",
+  "auditFieldNote": "Note",
+  "auditFieldRejectionReason": "Rejection reason",
+  "inviteMemberHintWhatsapp": "We'll send an invitation on WhatsApp so the member can create an account and join your team.",
+  "inviteRolesLabel": "Roles",
+  "inviteRolesHint": "Choose the roles that define what this employee can do. At least one is required.",
+  "inviteRolesRequired": "Choose at least one role.",
+  "inviteNoRoles": "No roles available. Create a role first from Roles & Permissions.",
+  "inviteDeliveryFailed": "The WhatsApp message could not be delivered.",
+  "phoneFieldHelper": "Pick a country code, or type the full number starting with +.",
+  "countrySearchHint": "Search by country or code",
+  "countryNoResults": "No matching countries",
+  "moreArchive": "Electronic archive",
+  "archiveTitle": "Electronic archive",
+  "archiveSubtitle": "Official company documents and their expiry dates",
+  "archiveNewDocument": "New document",
+  "archiveSearchHint": "Search by document name",
+  "archiveCount": "{count, plural, =1{1 document} other{{count} documents}}",
+  "@archiveCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "archiveEmpty": "No documents in the archive yet",
+  "archiveNoResults": "No documents match your search",
+  "archiveUncategorized": "Uncategorized",
+  "archiveFilterTitle": "Filter & sort",
+  "archiveFilterStatus": "Status",
+  "archiveFilterIssued": "Issue date",
+  "archiveFilterExpiry": "Expiry date",
+  "archiveSortBy": "Sort by",
+  "archiveSortCreated": "Date added",
+  "archiveSortExpiry": "Expiry date",
+  "archiveSortIssued": "Issue date",
+  "archiveSortName": "Name",
+  "archiveSortAsc": "Ascending",
+  "archiveSortDesc": "Descending",
+  "archiveStatusPermanent": "Permanent",
+  "archiveStatusValid": "Valid",
+  "archiveStatusExpiringSoon": "Expiring soon",
+  "archiveStatusExpired": "Expired",
+  "archiveExpiredAgo": "{count, plural, =1{Expired 1 day ago} other{Expired {count} days ago}}",
+  "@archiveExpiredAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "archiveNotifyDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "@archiveNotifyDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "archiveDetailsTitle": "Document details",
+  "archiveOpenFile": "Open document",
+  "archiveDownload": "Download",
+  "archiveInfoTitle": "Document information",
+  "archiveFieldName": "Title",
+  "archiveFieldReference": "Reference number",
+  "archiveFieldCategory": "Category",
+  "archiveFieldAuthority": "Issuing authority",
+  "archiveFieldIssued": "Issue date",
+  "archiveFieldExpires": "Expiry date",
+  "archiveFieldStatus": "Status",
+  "archiveFieldNotify": "Reminder before expiry",
+  "archiveFieldUploadedBy": "Uploaded by",
+  "archiveFieldAdded": "Date added",
+  "archiveFieldFile": "File name",
+  "archivePermanentValue": "No expiry",
+  "archiveNotesTitle": "Notes",
+  "archiveDelete": "Move to trash",
+  "archiveDeleteTitle": "Move to trash?",
+  "archiveDeleteBody": "“{name}” will be moved to the trash. You can restore it within 30 days.",
+  "@archiveDeleteBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archiveDeleted": "Moved to trash.",
+  "archiveFormNewTitle": "Add document",
+  "archiveFormEditTitle": "Edit document",
+  "archivePreviewFallback": "Document title",
+  "archiveStepBasics": "Basic information",
+  "archiveStepFile": "File",
+  "archiveStepDates": "Dates and reminder",
+  "archiveStepNotes": "Notes",
+  "archiveNameLabel": "Title",
+  "archiveNameHint": "Enter the document title",
+  "archiveNameRequired": "Title is required",
+  "archiveReferenceLabel": "Reference number (optional)",
+  "archiveReferenceHint": "e.g. DOC-2026-001",
+  "archiveAuthorityLabel": "Issuing authority (optional)",
+  "archiveAuthorityHint": "e.g. Ministry of Commerce",
+  "archiveCategoryLabel": "Category",
+  "archiveNoCategory": "None",
+  "archiveAddCategory": "New category",
+  "archiveCategoryNameLabel": "Category name",
+  "archivePickFile": "Tap to choose a file",
+  "archiveFileHint": "PDF, images, Word or Excel (up to 10 MB)",
+  "archiveFileRequired": "Please choose a file",
+  "archiveReplaceFile": "Replace file",
+  "archiveKeepFile": "Leave it as is to keep the current file.",
+  "archiveIssuedOn": "Issue date",
+  "archiveExpiresOn": "Expiry date",
+  "archivePermanentLabel": "Permanent document (no expiry date)",
+  "archiveExpiryRequired": "Choose an expiry date or mark the document as permanent",
+  "archiveExpiryBeforeIssue": "The expiry date is before the issue date",
+  "archiveNotifyLabel": "Remind me before expiry",
+  "archiveNotifyCustom": "Custom",
+  "archiveNotifyCustomLabel": "Days (1 to 365)",
+  "archiveNotifyInvalid": "Enter a number between 1 and 365",
+  "archiveNotesHint": "Add any extra notes…",
+  "archiveSave": "Save document",
+  "archiveAdded": "Document added to the archive.",
+  "archiveUpdated": "Document updated.",
+  "archiveCategoriesTitle": "Categories",
+  "archiveCategoriesEmpty": "No categories yet. Add the first one.",
+  "archiveCategoryAdd": "Add",
+  "archiveCategoryDeleteTitle": "Delete category?",
+  "archiveCategoryDeleteBody": "The category “{name}” will be deleted.",
+  "@archiveCategoryDeleteBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archiveCategoryDeleteBlocked": "This category still has documents. Move them to another category first.",
+  "archiveTrashTitle": "Trash",
+  "archiveTrashSubtitle": "Deleted documents are kept for 30 days",
+  "archiveTrashEmpty": "The trash is empty",
+  "archiveRestore": "Restore",
+  "archiveRestored": "Document restored.",
+  "archivePurgeIn": "{count, plural, =0{Deleted permanently today} =1{Deleted permanently in 1 day} other{Deleted permanently in {count} days}}",
+  "@archivePurgeIn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "archiveDeletedOn": "Deleted {date}",
+  "@archiveDeletedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  }
+}

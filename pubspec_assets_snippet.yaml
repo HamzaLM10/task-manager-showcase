@@ -1,0 +1,4 @@
+# أضف هذا داخل قسم flutter: في pubspec.yaml (بجانب generate: true إن وُجد)
+flutter:
+  assets:
+    - assets/images/
